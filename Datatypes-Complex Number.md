@@ -13,7 +13,16 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 Add Code Here
-
+```
+a=int(input()) 
+b=int(input()) 
+x=complex(a,b) 
+print(x) 
+print(x.real) 
+print(x.imag)
+```
 ## Output
+<img width="333" height="277" alt="image" src="https://github.com/user-attachments/assets/d0bd770b-7fc2-4eae-b3df-52d8b9d61535" />
 
 ## Result
+Hence the program is executed successfully!
